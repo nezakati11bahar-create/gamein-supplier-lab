@@ -1,0 +1,12 @@
+{
+  "name": "gamein-supplier-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Persian supplier-role game UI and local simulation for GAMEIN",
+  "scripts": {
+    "test": "node tests/smoke.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

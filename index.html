@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#1c3035">
+<meta name="description" content="کارخانه‌دار؛ رابط نقش ساپلایر گیمین با خرید مواد، تولید، توسعه محصول و مدیریت دارایی‌ها.">
+<title>کارخانه‌دار | قلمرو تولید — GAMEIN</title>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<a class="skip" href="#world">رفتن به فضای بازی</a>
+<div id="gm-supplier">
+<header class="game-header">
+  <a class="brand" href="./" aria-label="کارخانه‌دار، صفحه اصلی"><span class="brand-emblem" id="brand-icon"></span><span><b>کارخانه‌دار</b><small>قلمرو تولید و تجارت</small></span><i></i><span class="edition">GAMEIN<small>SUPPLIER LAB</small></span></a>
+  <div class="resource-bar" id="gm-summary"></div>
+  <div class="header-utilities"><button type="button" class="utility" data-action="help" aria-label="راهنمای بازی" title="راهنمای بازی">?</button><button type="button" class="utility" data-nav="reports" aria-label="گزارش عملکرد" id="notification-button"></button><span class="avatar" title="تیم آوند">آ</span></div>
+</header>
+<section class="world-toolbar"><div class="location"><span id="location-icon"></span><div><b>مجمع‌الجزایر صنعتگران</b><small>جزیرهٔ آوند <i></i> قلمرو ساپلایر</small></div></div><div class="map-filters" aria-label="نمای نقشه"><button type="button" data-filter="all" class="active">همهٔ قلمرو</button><button type="button" data-filter="own">دارایی‌های من</button><button type="button" data-filter="routes">مسیرهای حمل</button></div><div class="market-signal"><span id="market-icon"></span><span id="market-signal"></span></div></section>
+<nav class="side-rail" id="gm-nav" aria-label="بخش‌های بازی"></nav>
+<main class="world" id="world" aria-label="نقشهٔ تعاملی قلمرو تولید"><div id="map-transform"><div id="world-art"></div></div><div class="vignette"></div></main>
+<aside class="world-left" dir="rtl"><section class="quest-card paper" id="quest-card"></section><section class="portfolio-panel" id="portfolio-panel"></section></aside>
+<aside class="game-inspector" aria-label="مدیریت دارایی انتخاب‌شده" id="inspector"></aside>
+<div class="map-tools"><button type="button" data-action="zoom-in" aria-label="بزرگ‌نمایی">+</button><button type="button" data-action="zoom-out" aria-label="کوچک‌نمایی">−</button><button type="button" data-action="reset-map" aria-label="بازگشت به نمای نقشه" id="reset-map-icon"></button></div>
+<div class="world-caption"><span>قلمرو شما</span><i></i><span>گیمین؛ تأمین‌کنندهٔ مواد</span><i></i><span>تیم‌های ریتیلر</span></div>
+<footer class="game-footer"><div class="round-panel"><span class="round-seal" id="round-icon"></span><div><small>فصل تجارت</small><b id="gm-round"></b></div><div class="round-pips" id="round-pips" aria-hidden="true"></div></div><div class="footer-news"><span id="news-icon"></span><div><b id="footer-headline"></b><small id="gm-footer-note"></small></div></div><button type="button" class="primary next-round" id="gm-next">ثبت تصمیم‌ها و راند بعد</button></footer>
+<dialog id="workbench" aria-labelledby="workbench-title"><div class="workbench-shell"><header class="workbench-head"><span class="modal-emblem" id="workbench-icon"></span><div><small>دفتر مدیریت · تیم آوند</small><h1 id="workbench-title"></h1></div><button type="button" class="close-modal" data-action="close-modal" aria-label="بستن پنجره">×</button></header><div class="workbench-body" id="gm-page"></div><footer class="workbench-foot"><span>ذخیرهٔ خودکار روی این مرورگر · سناریوی نمایشی</span><button type="button" data-action="close-modal">بازگشت به قلمرو</button></footer></div></dialog>
+<dialog id="confirm-dialog" aria-labelledby="confirm-title"><div class="confirm-shell"><header><h2 id="confirm-title"></h2><button type="button" class="close-modal" data-action="close-confirm" aria-label="بستن">×</button></header><div id="confirm-body"></div><footer id="confirm-actions"></footer></div></dialog>
+<div id="gm-feedback" class="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<noscript>برای اجرای بازی، جاوااسکریپت مرورگر را فعال کنید.</noscript>
+<script src="./app.js"></script>
+</body></html>
